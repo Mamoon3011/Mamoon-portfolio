@@ -37,6 +37,7 @@
 /* Feature expansion: theme, GitHub, case studies, education, contact and accessible navigation */
 :root{color-scheme:dark;--page:#09090f;--surface:#11111b;--surface-raised:#171625;--text:#f4f2fa;--text-muted:#a3a0b1;--line:rgba(255,255,255,.11);--accent:#a78bfa;--accent-2:#63d7f7}
 :root[data-theme="light"]{color-scheme:light;--page:#f5f6fb;--surface:#fff;--surface-raised:#eef0f8;--text:#171526;--text-muted:#5f6072;--line:rgba(35,33,58,.15);--accent:#6945c7;--accent-2:#087ea3}
+:root[data-theme="light"]{--bg:#f5f6fb;--panel:#fff;--muted:#5f6072;--purple:#6945c7;color:#171526}
 body{background:var(--page);color:var(--text);transition:background .25s ease,color .25s ease}
 .site-shell{background:radial-gradient(ellipse at 80% 5%,rgba(104,72,173,.13),transparent 33%),var(--page);color:var(--text)}
 :root[data-theme="light"] .site-shell{background:radial-gradient(ellipse at 80% 5%,rgba(127,105,218,.12),transparent 34%),var(--page)}
