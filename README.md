@@ -1,33 +1,46 @@
-# Md Mamoon Rashid — Java Full Stack Developer Portfolio
+# Md Mamoon Rashid — Portfolio
 
-A responsive React + Vite portfolio with a dark premium visual style.
+A responsive personal portfolio built with React and Vite. The site highlights Java Full Stack development skills, project case studies, public GitHub activity, education, resume and contact options.
 
-## Included
-- About, skills, featured projects and contact sections
-- GitHub and LinkedIn profile links
-- Downloadable resume at `public/resume.pdf`
-- Responsive desktop and mobile layout
+## Stack
+
+- React + Vite
+- Plain CSS with responsive layouts and dark/light themes
+- GitHub public REST API for profile and repository information
 
 ## Run locally
-1. Install Node.js (LTS).
-2. Extract this ZIP and open the folder in VS Code or a terminal.
-3. Run `npm install`
-4. Run `npm run dev`
-5. Open the local URL shown by Vite.
 
-## Build for deployment
-Run `npm run build`. The production site is generated in `dist/`.
+```bash
+npm install
+npm run dev
+```
 
-## Deploy online (Vercel)
-1. Create a GitHub repository and push this project.
-2. Sign in to Vercel with GitHub and import the repository.
-3. Keep the framework preset as Vite, build command `npm run build`, and output directory `dist`.
-4. Deploy. Vercel will provide a public URL you can add to job applications.
+Create a local `.env` file from `.env.example` if you want to configure the optional LeetCode profile link.
 
-Netlify works too: import the GitHub repository, use `npm run build` and publish `dist`.
+## Build
 
-## Before publishing
-- Confirm your resume PDF in `public/resume.pdf` is the latest version.
-- The Veyora repository URL was not supplied, so its project card currently links to your GitHub profile and includes a reminder to add the exact repository URL.
-- Add a professional email address if you want an email contact link.
-- Review the project descriptions and remove any feature you do not want to claim in interviews.
+```bash
+npm run build
+npm run preview
+```
+
+## Optional integrations
+
+### LeetCode profile
+
+Set `VITE_LEETCODE_PROFILE_URL` to your public LeetCode profile URL to activate the personal profile link. Personal stats are not fabricated or displayed until a verified profile is connected.
+
+### GitHub activity
+
+The portfolio reads public profile and repository data from the GitHub REST API for `Mamoon3011`. The contribution chart is loaded from a public contribution-chart image service. Temporary rate limits or third-party outages may hide these widgets; the GitHub profile link remains available.
+
+## Content maintenance
+
+- Replace `public/resume.pdf` with the latest resume using the same filename.
+- Replace `public/profile.jpg` when updating the portfolio portrait.
+- Add verified certificates to the Certifications & Training section when the certificate name, issuer and date are available.
+- Keep project capabilities aligned with the repository documentation. Veyora's Razorpay integration is optional and disabled by default. Aurevia Bank uses mock-only payments and is a local demonstration, not a production banking platform.
+
+## Deployment
+
+The repository is configured for Vercel's standard Vite deployment. Build command: `npm run build`. Output directory: `dist`.
