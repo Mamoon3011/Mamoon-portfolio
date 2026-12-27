@@ -40,7 +40,7 @@ const projects = [
     category: 'Microservices banking demo',
     filters: ['Full Stack', 'Microservices'],
     summary: 'A local banking demonstration built with six Spring Boot microservices and a React interface, connected through an API Gateway.',
-    tags: ['Java 17', 'Spring Boot', 'React', 'MySQL', 'Kafka', 'Redis', 'REST APIs', 'Maven'],
+    tags: ['Java', 'Spring Boot', 'React', 'MySQL', 'Kafka', 'Redis', 'REST APIs', 'Maven'],
     repo: 'https://github.com/Mamoon3011/Aurevia-Bank',
     className: 'aurevia-visual',
     facts: [
@@ -175,7 +175,7 @@ function App() {
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className={`nav ${mobileMenuOpen ? 'nav-menu-open' : ''}`}>
         <a className="brand" href="#home" onClick={closeMobileMenu} aria-label="Mamoon Rashid home"><span className="brand-mark">M</span> mamoon<span className="brand-dot">.</span></a>
-        <nav className={mobileMenuOpen ? 'nav-links nav-links-open' : 'nav-links'} aria-label="Main navigation">
+        <nav id="mobile-navigation" className={mobileMenuOpen ? 'nav-links nav-links-open' : 'nav-links'} aria-label="Main navigation">
           <a href="#about" onClick={closeMobileMenu}>About</a>
           <a href="#skills" onClick={closeMobileMenu}>Skills</a>
           <a href="#projects" onClick={closeMobileMenu}>Projects</a>
@@ -353,10 +353,9 @@ function App() {
           <div className="education-grid">
             <article className="education-card">
               <span className="education-icon" aria-hidden="true">✦</span>
-              <p className="card-kicker">2022 — 2026</p>
+              <p className="card-kicker">UNDERGRADUATE EDUCATION</p>
               <h3>B.Tech — Artificial Intelligence & Machine Learning</h3>
               <p>Maulana Azad College of Engineering and Technology, Patna</p>
-              <div className="education-result"><strong>7.66</strong><span>CGPA</span></div>
             </article>
             <article className="education-card certification-card">
               <span className="education-icon" aria-hidden="true">⌁</span>
