@@ -405,7 +405,7 @@ function App() {
               <textarea id="contact-message" name="message" placeholder="Tell me a little about the opportunity…" rows="4" required minLength="10" maxLength="3000" />
               <button className="button button-primary form-submit" type="submit" disabled={contactState.status === 'sending'}>{contactState.status === 'sending' ? 'Sending…' : 'Send message'} <Arrow /></button>
               {contactState.message && <p className={`form-feedback ${contactState.status}`} role="status" aria-live="polite">{contactState.message}</p>}
-              {!contactEndpoint && <p className="form-setup-note">The form UI is ready. Message delivery needs a Formspree endpoint in the Vercel environment settings.</p>}
+
             </form>
           </div>
         </section>
