@@ -47,7 +47,7 @@ function App() {
             <div className="profile-halo halo-one" /><div className="profile-halo halo-two" />
             <div className="profile-orbit orbit-a" /><div className="profile-orbit orbit-b" />
             <div className="profile-photo-wrap">
-              <img className="profile-photo" src="/profile.webp" alt="Md Mamoon Rashid" />
+              <img className="profile-photo" src="/profile.jpg" alt="Md Mamoon Rashid" />
               <span className="photo-corner corner-top" /><span className="photo-corner corner-bottom" />
             </div>
             <div className="floating-chip chip-java">☕ Java</div>
