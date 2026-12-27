@@ -33,3 +33,154 @@
 @media(max-width:850px){.profile-art{height:420px;margin-top:25px}}
 @media(max-width:600px){.profile-art{height:390px;min-height:390px}.profile-photo-wrap{width:255px}.profile-art .chip-java{right:0;top:35px}.profile-art .chip-spring{left:0;bottom:75px}.chip-react{right:0;top:47%}.profile-orbit.orbit-a{width:340px}.profile-orbit.orbit-b{width:310px}.profile-caption{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Feature expansion: theme, GitHub, case studies, education, contact and accessible navigation */
+:root{color-scheme:dark;--page:#09090f;--surface:#11111b;--surface-raised:#171625;--text:#f4f2fa;--text-muted:#a3a0b1;--line:rgba(255,255,255,.11);--accent:#a78bfa;--accent-2:#63d7f7}
+:root[data-theme="light"]{color-scheme:light;--page:#f5f6fb;--surface:#fff;--surface-raised:#eef0f8;--text:#171526;--text-muted:#5f6072;--line:rgba(35,33,58,.15);--accent:#6945c7;--accent-2:#087ea3}
+body{background:var(--page);color:var(--text);transition:background .25s ease,color .25s ease}
+.site-shell{background:radial-gradient(ellipse at 80% 5%,rgba(104,72,173,.13),transparent 33%),var(--page);color:var(--text)}
+:root[data-theme="light"] .site-shell{background:radial-gradient(ellipse at 80% 5%,rgba(127,105,218,.12),transparent 34%),var(--page)}
+.nav{position:relative;z-index:20}
+.nav-links{display:flex;align-items:center;gap:27px;color:var(--text-muted);font-size:13px}
+.nav-links a{padding:8px 0}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--accent)}
+.nav-actions{display:flex;align-items:center;gap:11px}
+.theme-toggle,.mobile-menu-toggle{min-width:39px;height:39px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--text);cursor:pointer;font-size:18px}
+.theme-toggle:hover,.mobile-menu-toggle:hover{border-color:var(--accent)}
+.mobile-menu-toggle{display:none;padding:9px;flex-direction:column;justify-content:center;gap:4px}
+.mobile-menu-toggle span{display:block;height:2px;width:17px;background:currentColor;border-radius:2px}
+.skip-link{position:fixed;top:10px;left:10px;z-index:1000;padding:11px 15px;border-radius:7px;background:var(--accent);color:#100d1a;transform:translateY(-160%)}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+.project-filters{display:flex;flex-wrap:wrap;gap:9px;margin:-12px 0 28px}
+.filter-button{border:1px solid var(--line);background:var(--surface);color:var(--text-muted);padding:9px 14px;border-radius:30px;font:12px 'DM Mono',monospace;cursor:pointer}
+.filter-button:hover,.filter-button.active{background:linear-gradient(110deg,rgba(166,139,250,.2),rgba(99,215,247,.13));border-color:var(--accent);color:var(--text)}
+.case-study{margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
+.case-study summary,.resume-preview summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--accent);font-size:12px;font-weight:700;padding:7px 0}
+.case-study summary::-webkit-details-marker,.resume-preview summary::-webkit-details-marker{display:none}
+.case-study summary:focus-visible,.resume-preview summary:focus-visible{outline-offset:5px}
+.case-study-content{padding:12px 0 3px;color:var(--text-muted);font-size:12px;line-height:1.8}
+.case-study-content h4{font:700 12px Manrope,sans-serif;color:var(--text);margin:14px 0 7px}
+.case-study-content ul{padding-left:18px;margin:0}
+.case-study-content li{margin:0 0 7px}
+.architecture-flow{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.architecture-flow span{border:1px solid var(--line);border-radius:6px;background:var(--surface-raised);padding:7px 11px}
+.architecture-flow b{color:var(--accent);padding-left:15px}
+.project-caveat{padding:11px 13px;border-left:2px solid var(--accent);background:var(--surface-raised);border-radius:0 7px 7px 0}
+.github-section,.leetcode-section,.education-section,.resume-section{padding-top:95px;padding-bottom:100px;border-top:1px solid var(--line)}
+.github-overview{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.github-profile-card,.github-stats,.contribution-panel,.repo-card,.leetcode-panel,.education-card,.resume-preview,.contact-form{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text)}
+.github-profile-card{display:flex;align-items:center;gap:18px;padding:22px}
+.github-avatar{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font:800 26px Manrope;color:#140f20;background:linear-gradient(130deg,#b69aff,#69dfff);flex-shrink:0}
+.github-profile-card h3,.repo-heading h3,.contribution-panel h3,.form-heading h3{font:700 16px Manrope;margin:0 0 5px}
+.github-profile-card p,.contribution-panel p,.form-heading p{margin:0;color:var(--text-muted);font-size:12px}
+.github-profile-card .text-link{margin-top:8px}
+.github-stats{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;padding:15px}
+.github-stats div{display:flex;flex-direction:column;gap:5px;text-align:center}
+.github-stats strong{font:800 25px Manrope;color:var(--accent)}
+.github-stats span{font-size:10px;color:var(--text-muted)}
+.contribution-panel{margin-top:14px;padding:22px}
+.contribution-panel>a{display:block;margin-top:17px;overflow-x:auto}
+.contribution-panel img{display:block;width:100%;min-width:560px;max-height:145px;object-fit:contain;object-position:left center}
+.repo-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:32px 0 15px}
+.repo-heading h3{font-size:17px;margin:0}
+.repo-heading>a{font-size:11px;color:var(--accent)}
+.repo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.repo-card{padding:17px;min-width:0;transition:transform .2s,border-color .2s}
+.repo-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.repo-card-top{display:flex;justify-content:space-between;gap:8px;color:var(--accent);font-size:13px}
+.repo-card p{min-height:42px;font-size:11px;line-height:1.6;color:var(--text-muted)}
+.repo-meta{display:flex;gap:12px;flex-wrap:wrap;font:10px 'DM Mono',monospace;color:var(--text-muted)}
+.muted-message,.empty-state{color:var(--text-muted);font-size:13px}
+.leetcode-panel{display:flex;align-items:center;gap:24px;padding:27px}
+.leetcode-mark{width:76px;height:76px;flex-shrink:0;display:grid;place-items:center;border-radius:22px;background:linear-gradient(145deg,#262035,#151320);border:1px solid rgba(255,190,100,.32);font:800 22px Manrope;color:#ffb86b}
+.leetcode-copy h2{font:750 28px Manrope;margin:0 0 10px;letter-spacing:-1px}
+.leetcode-copy h2 em{font-style:normal;color:var(--accent)}
+.leetcode-copy p{font-size:13px;line-height:1.8;color:var(--text-muted);max-width:650px;margin:0 0 17px}
+.profile-pending{display:flex;align-items:center;gap:15px;flex-wrap:wrap;color:var(--text-muted);font-size:11px}
+.profile-pending .text-link{margin:0}
+.education-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+.education-card{padding:26px;position:relative;min-height:225px}
+.education-icon{font-size:23px;color:var(--accent)}
+.card-kicker{font:10px 'DM Mono',monospace;letter-spacing:1px;color:var(--accent);margin:16px 0 10px}
+.education-card h3{font:700 19px/1.45 Manrope;max-width:600px;margin:0 0 9px}
+.education-card>p:not(.card-kicker){font-size:12px;color:var(--text-muted);line-height:1.7;margin:0}
+.education-result{margin-top:18px;display:flex;align-items:baseline;gap:8px}
+.education-result strong{font:800 27px Manrope;color:var(--accent)}
+.education-result span{font:10px 'DM Mono',monospace;color:var(--text-muted)}
+.certificate-note{display:inline-block;margin-top:17px;font-size:11px;color:var(--accent)}
+.resume-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:25px}
+.resume-actions{display:flex;gap:10px;flex-wrap:wrap}
+.resume-preview{margin-top:25px;padding:17px 20px}
+.resume-frame-wrap{margin-top:12px;height:680px;overflow:hidden;border-radius:8px;background:#fff}
+.resume-frame-wrap iframe{width:100%;height:100%;border:0}
+.contact-layout{display:grid;grid-template-columns:1fr .88fr;gap:50px;align-items:start}
+.contact-content{text-align:left;padding-top:10px}
+.contact-content .eyebrow{justify-content:flex-start}
+.contact-content h2{font:800 clamp(42px,5vw,65px)/1.08 Manrope;letter-spacing:-3px;margin:24px 0}
+.contact-content>p:not(.eyebrow){color:var(--text-muted);font-size:14px;line-height:1.8;max-width:430px}
+.contact-actions{justify-content:flex-start}
+.contact-form{padding:24px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.form-heading{margin-bottom:5px}
+.contact-form label{font-size:11px;font-weight:700;color:var(--text)}
+.contact-form input,.contact-form textarea{font:13px 'DM Sans',sans-serif;color:var(--text);background:var(--page);border:1px solid var(--line);border-radius:7px;padding:12px;resize:vertical}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:var(--text-muted)}
+.form-submit{justify-content:center;border:0;cursor:pointer;margin-top:4px}
+.form-submit:disabled{opacity:.65;cursor:wait}
+.form-feedback,.form-setup-note{font-size:11px;line-height:1.6;margin:5px 0 0;color:var(--text-muted)}
+.form-feedback.success{color:#36a878}.form-feedback.error{color:#d67d75}
+.contact-form .form-setup-note{padding-top:9px;border-top:1px solid var(--line)}
+footer{color:var(--text-muted)}
+:root[data-theme="light"] .nav,:root[data-theme="light"] footer{border-color:var(--line)}
+:root[data-theme="light"] .nav-links{color:var(--text-muted)}
+:root[data-theme="light"] .hero{background-image:linear-gradient(rgba(90,84,130,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(90,84,130,.045) 1px,transparent 1px)}
+:root[data-theme="light"] .hero h2,:root[data-theme="light"] .project-info h3,:root[data-theme="light"] .section-title,:root[data-theme="light"] .education-card h3,:root[data-theme="light"] .github-profile-card h3{color:var(--text)}
+:root[data-theme="light"] .about-copy .lead{color:#333247}
+:root[data-theme="light"] .skill-card,:root[data-theme="light"] .project-card{background:var(--surface);border-color:var(--line)}
+:root[data-theme="light"] .skill-card{background:linear-gradient(145deg,#fff,#f0eff8)}
+:root[data-theme="light"] .tags span,:root[data-theme="light"] .project-tags span{background:#f0eff8;color:#39354a;border-color:#dedbea}
+:root[data-theme="light"] .project-visual{color:#28223a}
+:root[data-theme="light"] .button-secondary{color:var(--text);border-color:var(--line)}
+:root[data-theme="light"] .floating-chip{color:var(--text);background:rgba(255,255,255,.9)}
+:root[data-theme="light"] .profile-caption{background:rgba(255,255,255,.92);color:#28223a}
+:root[data-theme="light"] .leetcode-mark{background:#fff7ec}
+@media(max-width:900px){
+  .nav-links{gap:15px}
+  .repo-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-layout{gap:28px}
+}
+@media(max-width:700px){
+  .nav{height:72px;padding:0 18px}
+  .nav-actions{gap:8px}
+  .mobile-menu-toggle{display:flex}
+  .nav .nav-cta{display:none}
+  .nav-links{display:none;position:absolute;top:71px;left:12px;right:12px;padding:17px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 20px 50px #0005;flex-direction:column;align-items:stretch;gap:3px}
+  .nav-links.nav-links-open{display:flex}
+  .nav-links a{padding:12px 10px;border-radius:7px}
+  .nav-links a:hover{background:var(--surface-raised)}
+  .github-overview,.education-grid,.contact-layout{grid-template-columns:1fr}
+  .github-stats{min-height:100px}
+  .repo-grid{grid-template-columns:1fr}
+  .repo-card p{min-height:0}
+  .resume-heading{align-items:flex-start;flex-direction:column}
+  .resume-frame-wrap{height:480px}
+  .contact-content h2{font-size:47px}
+  .leetcode-panel{align-items:flex-start;gap:17px;padding:20px}
+  .leetcode-mark{width:54px;height:54px;border-radius:15px;font-size:17px}
+  .github-section,.leetcode-section,.education-section,.resume-section{padding-top:75px;padding-bottom:75px}
+  .repo-heading{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:450px){
+  .github-profile-card{align-items:flex-start;padding:17px}
+  .github-avatar{width:47px;height:47px}
+  .github-stats{padding:12px 6px}
+  .github-stats strong{font-size:21px}
+  .github-stats span{font-size:9px}
+  .contribution-panel{padding:15px}
+  .contact-form{padding:18px}
+  .resume-actions{width:100%}
+  .resume-actions .button{flex:1;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
