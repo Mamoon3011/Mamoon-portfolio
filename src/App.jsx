@@ -3,7 +3,6 @@ import React, { useEffect, useMemo, useState } from 'react';
 const github = 'https://github.com/Mamoon3011';
 const linkedin = 'https://www.linkedin.com/in/md-mamoon-rashid-24a5a941';
 const leetcodeProfile = import.meta.env.VITE_LEETCODE_PROFILE_URL || '';
-const contactEndpoint = import.meta.env.VITE_CONTACT_FORM_ENDPOINT || '';
 
 const skills = [
   { title: 'Programming', items: ['Java', 'OOP', 'Collections', 'JavaScript'] },
@@ -93,7 +92,6 @@ function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeFilter, setActiveFilter] = useState('All');
   const [githubData, setGithubData] = useState({ user: null, repositories: [], loading: true, error: false });
-  const [contactState, setContactState] = useState({ status: 'idle', message: '' });
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -143,30 +141,6 @@ function App() {
     [activeFilter]
   );
 
-  async function handleContactSubmit(event) {
-    event.preventDefault();
-    if (!contactEndpoint) {
-      setContactState({
-        status: 'error',
-        message: 'The form needs a Formspree endpoint before it can deliver messages. You can still contact me through LinkedIn.',
-      });
-      return;
-    }
-
-    setContactState({ status: 'sending', message: 'Sending your message…' });
-    try {
-      const response = await fetch(contactEndpoint, {
-        method: 'POST',
-        body: new FormData(event.currentTarget),
-        headers: { Accept: 'application/json' },
-      });
-      if (!response.ok) throw new Error('The message could not be sent. Please try again or use LinkedIn.');
-      event.currentTarget.reset();
-      setContactState({ status: 'success', message: 'Thanks! Your message has been sent.' });
-    } catch (error) {
-      setContactState({ status: 'error', message: error.message || 'Something went wrong. Please try again.' });
-    }
-  }
 
   const closeMobileMenu = () => setMobileMenuOpen(false);
 
@@ -395,18 +369,7 @@ function App() {
                 <a className="button button-secondary" href={github} target="_blank" rel="noreferrer">Explore GitHub <Arrow /></a>
               </div>
             </div>
-            <form className="contact-form" onSubmit={handleContactSubmit}>
-              <div className="form-heading"><h3>Send a message</h3><p>Share a role, project or opportunity.</p></div>
-              <label htmlFor="contact-name">Your name</label>
-              <input id="contact-name" name="name" type="text" autoComplete="name" placeholder="Jane Smith" required maxLength="80" />
-              <label htmlFor="contact-email">Email address</label>
-              <input id="contact-email" name="email" type="email" autoComplete="email" placeholder="jane@example.com" required maxLength="120" />
-              <label htmlFor="contact-message">Message</label>
-              <textarea id="contact-message" name="message" placeholder="Tell me a little about the opportunity…" rows="4" required minLength="10" maxLength="3000" />
-              <button className="button button-primary form-submit" type="submit" disabled={contactState.status === 'sending'}>{contactState.status === 'sending' ? 'Sending…' : 'Send message'} <Arrow /></button>
-              {contactState.message && <p className={`form-feedback ${contactState.status}`} role="status" aria-live="polite">{contactState.message}</p>}
 
-            </form>
           </div>
         </section>
       </main>
