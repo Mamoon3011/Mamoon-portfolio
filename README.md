@@ -7,7 +7,6 @@ A responsive personal portfolio built with React and Vite. The site highlights J
 - React + Vite
 - Plain CSS with responsive layouts and dark/light themes
 - GitHub public REST API for profile and repository information
-- Formspree (optional) for contact form delivery
 
 ## Run locally
 
@@ -16,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Create a local `.env` file from `.env.example` when you want to configure optional integrations.
+Create a local `.env` file from `.env.example` if you want to configure the optional LeetCode profile link.
 
 ## Build
 
@@ -26,17 +25,6 @@ npm run preview
 ```
 
 ## Optional integrations
-
-### Contact form
-
-The contact form validates inputs in the browser and posts to a Formspree endpoint. It will not send messages until a form endpoint has been configured.
-
-1. Create a form at [Formspree](https://formspree.io/).
-2. Copy the form endpoint.
-3. Set `VITE_CONTACT_FORM_ENDPOINT` to that URL in your local `.env` and in the Vercel project environment variables.
-4. Redeploy and test with a message you can verify.
-
-Do not put private API keys in frontend environment variables. Vite exposes variables prefixed with `VITE_` to the browser; only use a public form endpoint here.
 
 ### LeetCode profile
 
