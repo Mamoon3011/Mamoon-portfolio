@@ -8,6 +8,7 @@ const skills = [
   { title: 'Backend', items: ['Spring Boot', 'Spring Security', 'REST APIs', 'Microservices'] },
   { title: 'Frontend', items: ['React', 'HTML5', 'CSS3'] },
   { title: 'Database & Tools', items: ['MySQL', 'Redis', 'Kafka', 'Git', 'GitHub', 'Maven'] },
+  { title: 'AI & Developer Tools', items: ['ChatGPT', 'Claude', 'GitHub Copilot'] },
 ];
 
 function Arrow() { return <span aria-hidden="true">↗</span>; }
