@@ -1,7 +1,7 @@
 import React from 'react';
 
 const github = 'https://github.com/Mamoon3011';
-const linkedin = 'https://www.linkedin.com/in/md-mamoon-rashid-24a5a9415';
+const linkedin = 'https://www.linkedin.com/in/md-mamoon-rashid-24a5a941';
 
 const skills = [
   { title: 'Programming', items: ['Java', 'OOP', 'Collections', 'JavaScript'] },
@@ -43,23 +43,17 @@ function App() {
               <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
             </div>
           </div>
-          <div className="hero-art" aria-label="Decorative developer code illustration">
-            <div className="glow glow-one" /><div className="glow glow-two" />
-            <div className="code-card">
-              <div className="window-bar"><i /><i /><i /><span>developer.java</span></div>
-              <div className="code-lines">
-                <p><b>01</b> <span className="pink">public class</span> <span className="violet">Developer</span> {'{'}</p>
-                <p><b>02</b> &nbsp; <span className="pink">String</span> name = <span className="green">"Mamoon"</span>;</p>
-                <p><b>03</b> &nbsp; <span className="pink">String</span> role =</p>
-                <p><b>04</b> &nbsp;&nbsp; <span className="green">"Java Full Stack"</span>;</p>
-                <p><b>05</b> &nbsp; <span className="pink">boolean</span> learning = <span className="violet">true</span>;</p>
-                <p><b>06</b> {'}'}</p>
-              </div>
-              <div className="code-footer"><span className="pulse" /> Building. Learning. Improving.</div>
+          <div className="hero-art profile-art" aria-label="Portrait of Md Mamoon Rashid">
+            <div className="profile-halo halo-one" /><div className="profile-halo halo-two" />
+            <div className="profile-orbit orbit-a" /><div className="profile-orbit orbit-b" />
+            <div className="profile-photo-wrap">
+              <img className="profile-photo" src="/profile.webp" alt="Md Mamoon Rashid" />
+              <span className="photo-corner corner-top" /><span className="photo-corner corner-bottom" />
             </div>
             <div className="floating-chip chip-java">☕ Java</div>
             <div className="floating-chip chip-spring">✳ Spring Boot</div>
-            <div className="orbit orbit-a" /><div className="orbit orbit-b" />
+            <div className="floating-chip chip-react">⚛ React</div>
+            <div className="profile-caption"><span className="pulse" /> AVAILABLE FOR OPPORTUNITIES</div>
           </div>
           <a className="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
         </section>
@@ -114,7 +108,7 @@ function App() {
                 <h3>Veyora <span>↗</span></h3>
                 <p>A full-stack e-commerce application with customer and admin experiences. Includes product browsing, cart and order workflows, authentication, product details, reviews and payment integration.</p>
                 <div className="project-tags"><span>Spring Boot</span><span>React</span><span>MySQL</span><span>Spring Security</span><span>Razorpay</span><span>Flyway</span></div>
-                <div className="project-links"><a href="https://github.com/Mamoon3011" target="_blank" rel="noreferrer">GitHub profile <Arrow /></a><span className="private-note">Add the Veyora repository URL when published</span></div>
+                <div className="project-links"><a href="https://github.com/Mamoon3011/Veyora" target="_blank" rel="noreferrer">View Veyora on GitHub <Arrow /></a></div>
               </div>
             </article>
             <article className="project-card project-card-reverse">
